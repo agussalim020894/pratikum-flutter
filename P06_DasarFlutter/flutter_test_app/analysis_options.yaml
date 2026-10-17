@@ -1,0 +1,15 @@
+# Pengaturan analyzer & formatter untuk project praktikum.
+include: package:flutter_lints/flutter.yaml
+
+# Pertahankan "trailing commas" (koma di akhir parameter) seperti
+# yang diajarkan di modul, saat file diformat otomatis (Shift+Alt+F).
+formatter:
+  trailing_commas: preserve
+
+linter:
+  rules:
+    # Kode modul memakai gaya "{Key? key}) : super(key: key)" dan
+    # meletakkan argumen child sebelum onPressed. Gaya ini tetap benar,
+    # jadi saran (info) berikut dimatikan agar panel PROBLEMS bersih.
+    use_super_parameters: false
+    sort_child_properties_last: false

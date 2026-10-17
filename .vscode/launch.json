@@ -1,0 +1,178 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Dart: Jalankan file yang sedang dibuka",
+      "type": "dart",
+      "request": "launch",
+      "program": "${file}",
+      "console": "terminal"
+    },
+    {
+      "name": "P01 - ex2_kedua (dengan argumen buah)",
+      "type": "dart",
+      "request": "launch",
+      "program": "${workspaceFolder}/P01_PengenalanDart/ex2_kedua.dart",
+      "console": "terminal",
+      "args": [
+        "Apel",
+        "Durian",
+        "Dendan",
+        "Mangga"
+      ]
+    },
+    {
+      "name": "P05 - ex18 async/await (mode 1)",
+      "type": "dart",
+      "request": "launch",
+      "program": "${workspaceFolder}/P05_Kelas_Objek/ex18_async_await_future.dart",
+      "console": "terminal",
+      "args": [
+        "1"
+      ]
+    },
+    {
+      "name": "P05 - ex18 async/await (mode 2)",
+      "type": "dart",
+      "request": "launch",
+      "program": "${workspaceFolder}/P05_Kelas_Objek/ex18_async_await_future.dart",
+      "console": "terminal",
+      "args": [
+        "2"
+      ]
+    },
+    {
+      "name": "P06 - Dasar Flutter (flutter_test_app)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P06_DasarFlutter/flutter_test_app",
+      "program": "${workspaceFolder}/P06_DasarFlutter/flutter_test_app/lib/main.dart"
+    },
+    {
+      "name": "P07 - main.dart (Action Button + Data Pengujian)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/main.dart"
+    },
+    {
+      "name": "P07 A. Text Widget",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/a_text_widget.dart"
+    },
+    {
+      "name": "P07 B. ElevatedButton",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/b_elevated_button.dart"
+    },
+    {
+      "name": "P07 C. Stateful Widget",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/c_stateful_widget.dart"
+    },
+    {
+      "name": "P07 D1. Row",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/d1_row.dart"
+    },
+    {
+      "name": "P07 D2. Column",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/d2_column.dart"
+    },
+    {
+      "name": "P07 D3. Row berisi Column",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/d3_row_column.dart"
+    },
+    {
+      "name": "P07 D4. Column berisi Row",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/d4_column_row.dart"
+    },
+    {
+      "name": "P07 E. Profil POLBENG (Row & Column UI)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/e_profil_polbeng.dart"
+    },
+    {
+      "name": "P07 F1. EdgeInsets.all",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/f1_edgeinsets_all.dart"
+    },
+    {
+      "name": "P07 F2. EdgeInsets.only",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/f2_edgeinsets_only.dart"
+    },
+    {
+      "name": "P07 G1. Text softWrap",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/g1_text_softwrap.dart"
+    },
+    {
+      "name": "P07 G2. Text textAlign",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/g2_text_align.dart"
+    },
+    {
+      "name": "P07 G3. ListView Image",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/g3_listview_image.dart"
+    },
+    {
+      "name": "P07 G4. Action Button (versi modul)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/langkah/g4_action_button.dart"
+    },
+    {
+      "name": "P07 Evaluasi 1 - Tabel Mahasiswa",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/evaluasi/eval1_tabel_mahasiswa.dart"
+    },
+    {
+      "name": "P07 Evaluasi 2 - Deskripsi Hari",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/evaluasi/eval2_deskripsi_hari.dart"
+    },
+    {
+      "name": "P07 Evaluasi 3 - Profil Saya",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/P07_Widget/widget_dasar",
+      "program": "${workspaceFolder}/P07_Widget/widget_dasar/lib/evaluasi/eval3_profil.dart"
+    }
+  ]
+}

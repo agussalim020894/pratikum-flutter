@@ -1,0 +1,7 @@
+# File hasil build / cache (dibuat otomatis, tidak perlu disimpan)
+.dart_tool/
+build/
+*.exe
+
+# Arsip cadangan lokal
+00_Setup/*.zip

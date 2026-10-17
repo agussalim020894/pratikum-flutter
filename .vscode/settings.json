@@ -1,0 +1,21 @@
+{
+  "dart.flutterSdkPath": "C:\\flutter",
+  "dart.addSdkToTerminalPath": true,
+  "dart.cliConsole": "terminal",
+  "dart.openDevTools": "never",
+  "code-runner.runInTerminal": true,
+  "code-runner.fileDirectoryAsCwd": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.clearPreviousOutput": true,
+  "[dart]": {
+    "editor.formatOnSave": true,
+    "editor.rulers": [
+      80
+    ],
+    "editor.tabSize": 2
+  },
+  "files.exclude": {
+    "**/.dart_tool": true,
+    "**/build": true
+  }
+}
