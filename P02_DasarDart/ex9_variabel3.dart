@@ -1,4 +1,3 @@
-//inisialisasi variabel
 void main(List<String> args) {
   int a = 1, b = 2, c = 3;
   print("Nilai awal a: " + a.toString());

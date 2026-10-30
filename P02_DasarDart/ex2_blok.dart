@@ -1,4 +1,3 @@
-//blok program
 void main(List<String> args) {
   int a = 9;
   if (a > 0) {

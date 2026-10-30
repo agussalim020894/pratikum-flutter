@@ -1,4 +1,3 @@
-//interpolasi string $
 void main(List<String> args) {
   var a = 2;
   var b = 3;

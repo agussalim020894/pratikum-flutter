@@ -1,4 +1,3 @@
-//tipe data bilangan (dart tidak mendukung bilangan biner dan oktal)
 void main(List<String> args) {
   int dec = 255;
   int hex1 = 0xff;

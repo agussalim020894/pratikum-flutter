@@ -1,4 +1,3 @@
-//variabel var
 void main(List<String> args) {
   var x;
   x = 1;

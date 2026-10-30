@@ -1,4 +1,3 @@
-//variabel dynamic
 void main(List<String> args) {
   dynamic x;
   x = 1;

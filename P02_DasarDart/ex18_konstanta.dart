@@ -1,4 +1,3 @@
-//konstanta
 void main(List<String> args) {
   final String BAHASA = 'Dart';
   final VERSI = '2.1.0';

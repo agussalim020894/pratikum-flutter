@@ -1,4 +1,3 @@
-//variabel global
 int globalVar = 10;
 
 void updateGlobalVar(int val) {

@@ -1,8 +1,3 @@
-//membaca data dari input keyboard
-// Program ini membaca input keyboard -> jalankan di TERMINAL:
-//   dart ex17_baca_input.dart
-// [Dart 3 / null safety] stdin.readLineSync() bertipe String? sehingga
-// ditambahkan "!" (pasti tidak null) saat di-parse.
 import 'dart:io';
 
 void main(List<String> args) {

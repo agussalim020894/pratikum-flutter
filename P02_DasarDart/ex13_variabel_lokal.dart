@@ -1,4 +1,3 @@
-//variabel lokal
 double div(double a, double b) {
   double c = a / b;
   return c;

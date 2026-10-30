@@ -1,4 +1,3 @@
-//dalam dart semua adalah objek
 void f() {}
 void main(List<String> args) {
   print(f is Function);

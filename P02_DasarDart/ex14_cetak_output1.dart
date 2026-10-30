@@ -1,4 +1,3 @@
-//menampilkan data ke layar
 void main(List<String> args) {
   String prodi = 'Rekayasa Perangkat Lunak';
   String jurusan = 'Teknik Informatika';

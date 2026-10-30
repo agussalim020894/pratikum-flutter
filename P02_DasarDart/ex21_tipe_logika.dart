@@ -1,4 +1,3 @@
-//tipe logika boolean
 void main(List<String> args) {
   bool ganjil;
   num bilangan = 3;

@@ -1,4 +1,3 @@
-//contoh komentar
 void main(List<String> args) {
   //komentar satu baris
   //ini komentar kedua

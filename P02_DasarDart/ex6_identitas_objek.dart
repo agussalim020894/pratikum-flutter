@@ -1,4 +1,3 @@
-//identitas dua buah objek
 void main(List<String> args) {
   int a = 123;
   double b = 123.456;

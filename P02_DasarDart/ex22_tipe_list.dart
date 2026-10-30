@@ -1,5 +1,3 @@
-//tipe list
-// [Dart 3] konstruktor List<int>() sudah dihapus, diganti List<int>.empty(growable: true)
 void main(List<String> args) {
   List<int> list1 = [];
   List<int> list2 = List<int>.empty(growable: true);

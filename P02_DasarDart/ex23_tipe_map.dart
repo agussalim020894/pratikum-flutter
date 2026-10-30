@@ -1,4 +1,3 @@
-//tipe map
 void main(List<String> args) {
   Map<String, int> map1 = {};
   Map<String, int> map2 = Map<String, int>();

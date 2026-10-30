@@ -1,4 +1,3 @@
-//tipe objek
 void main(List<String> args) {
   Person dadang = Person('Dadang', 25);
   Person dewi = Person('Dewi', 22);
