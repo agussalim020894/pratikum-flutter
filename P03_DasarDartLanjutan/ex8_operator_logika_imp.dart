@@ -1,5 +1,3 @@
-//implementasi operator logika
-// Program membaca input keyboard -> jalankan di TERMINAL.
 import 'dart:io';
 
 void main(List<String> args) {

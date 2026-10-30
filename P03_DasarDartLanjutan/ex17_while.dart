@@ -1,4 +1,3 @@
-//struktur perulangan menggunakan while
 import 'dart:io';
 
 void main(List<String> args) {

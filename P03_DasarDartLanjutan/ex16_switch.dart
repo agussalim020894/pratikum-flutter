@@ -1,4 +1,3 @@
-//struktur pemilihan menggunakan switch
 import 'dart:io';
 
 void main(List<String> args) {

@@ -1,4 +1,3 @@
-//operator decreament (pengurangan nilai dengan 1)
 void main(List<String> args) {
   int a = 9, b = a;
   print('Pre-decreament');

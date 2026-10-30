@@ -1,6 +1,3 @@
-//penerapan operator relasional
-// Program membaca input keyboard -> jalankan di TERMINAL.
-// [Dart 3] stdin.readLineSync() bertipe String?, jadi ditambahkan "!".
 import 'dart:io';
 
 void main(List<String> args) {

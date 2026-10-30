@@ -1,4 +1,3 @@
-//operator logika
 void main(List<String> args) {
   print('Logika AND');
   print('true && true\t: ${true && true}');

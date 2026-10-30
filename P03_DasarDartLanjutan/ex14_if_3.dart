@@ -1,4 +1,3 @@
-//struktur pemilihan menggunakan if tiga kondisi
 import 'dart:io';
 
 void main(List<String> args) {

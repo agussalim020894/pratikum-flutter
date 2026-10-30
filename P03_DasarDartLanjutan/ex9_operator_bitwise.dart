@@ -1,4 +1,3 @@
-//operator bitwise
 void main(List<String> args) {
   int a = 120;
   int b = 127;
@@ -6,7 +5,9 @@ void main(List<String> args) {
   print('Bitwise AND');
   print('$a & $b: ${a & b}');
 
-  print('\nBitwise OR'); // di modul tertulis ']n' (salah ketik), seharusnya '\n'
+  print(
+    '\nBitwise OR',
+  ); // di modul tertulis ']n' (salah ketik), seharusnya '\n'
   print('$a | $b: ${a | b}');
 
   print('\nBitwise XOR');
