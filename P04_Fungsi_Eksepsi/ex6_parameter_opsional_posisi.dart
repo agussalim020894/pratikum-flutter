@@ -1,4 +1,3 @@
-// [Dart 3 / null safety] parameter opsional tanpa nilai default harus nullable (int?)
 void printString(String s, [int? n]) {
   if (n == null) {
     n = 1;

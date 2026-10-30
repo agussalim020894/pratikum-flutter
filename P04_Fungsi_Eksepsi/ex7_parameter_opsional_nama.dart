@@ -1,4 +1,3 @@
-// [Dart 3 / null safety] parameter bernama tanpa nilai default harus nullable
 import 'dart:io';
 
 void printString(String s, {int? n, bool? newLine}) {

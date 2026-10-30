@@ -1,4 +1,3 @@
-// Program membaca input keyboard -> jalankan di TERMINAL.
 import 'dart:io';
 
 void main(List<String> args) {
@@ -9,7 +8,7 @@ void main(List<String> args) {
     'Rabu',
     'Kamis',
     'Jumat',
-    'Sabtu'
+    'Sabtu',
   ];
   int index;
   stdout.write('Masukkan nomor hari: ');

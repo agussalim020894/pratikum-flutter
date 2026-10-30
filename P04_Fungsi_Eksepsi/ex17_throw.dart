@@ -1,5 +1,3 @@
-// Program membaca input keyboard -> jalankan di TERMINAL.
-// Coba masukkan b = 0 untuk melihat eksepsi.
 import 'dart:io';
 
 void main(List<String> args) {

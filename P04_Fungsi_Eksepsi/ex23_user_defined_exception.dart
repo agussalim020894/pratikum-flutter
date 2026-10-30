@@ -1,5 +1,3 @@
-// Program membaca input keyboard -> jalankan di TERMINAL.
-// [Dart 3 / null safety] atribut message dibuat nullable (String?)
 import 'dart:io';
 
 class NegativeError implements Exception {
