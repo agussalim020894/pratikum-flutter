@@ -1,4 +1,3 @@
-// [Dart 3 / null safety] atribut yang diisi di badan konstruktor diberi "late"
 class Point {
   late int _x;
   late int _y;

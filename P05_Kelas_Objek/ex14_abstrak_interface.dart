@@ -1,5 +1,3 @@
-// Catatan: di modul tertulis 'abstrak_interface/moster_ubur_ubur.dart' (salah ketik),
-// nama file yang benar adalah 'abstrak_interface/monster_ubur_ubur.dart'.
 import 'abstrak_interface/flying_monster.dart';
 import 'abstrak_interface/monster.dart';
 import 'abstrak_interface/monster_kecoa.dart';

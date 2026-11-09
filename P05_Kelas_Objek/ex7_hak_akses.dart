@@ -1,6 +1,3 @@
-// [Dart 3 / null safety] atribut yang diisi di badan konstruktor diberi "late"
-// Catatan: di Dart, "_" (private) berlaku per FILE/library, sehingga main()
-// yang berada di file yang sama masih bisa mengakses _x, _y dan _clone().
 class Point {
   late int _x;
   late int _y;

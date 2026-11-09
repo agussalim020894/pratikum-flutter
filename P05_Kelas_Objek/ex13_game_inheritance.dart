@@ -1,5 +1,3 @@
-// Catatan: di modul tertulis 'game/moster_ubur_ubur.dart' (salah ketik),
-// nama file yang benar adalah 'game/monster_ubur_ubur.dart'.
 import 'game/hero.dart';
 import 'game/monster.dart';
 import 'game/monster_kecoa.dart';
@@ -35,5 +33,6 @@ void main(List<String> args) {
   }
 
   print(
-      'Monster sejenis ubur-ubur berenang ${(monsterUbur as MonsterUburUbur).swim()}');
+    'Monster sejenis ubur-ubur berenang ${(monsterUbur as MonsterUburUbur).swim()}',
+  );
 }

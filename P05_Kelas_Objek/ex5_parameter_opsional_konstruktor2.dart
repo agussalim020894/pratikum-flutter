@@ -1,4 +1,3 @@
-// [Dart 3 / null safety] parameter opsional posisi -> atribut nullable (int?)
 class Point {
   int? x;
   int? y;

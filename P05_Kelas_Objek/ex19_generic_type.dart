@@ -1,4 +1,3 @@
-// [Dart 3 / null safety] getData() bisa mengembalikan null -> tipe Tipe?
 class SecureBox<Tipe> {
   final Tipe _data;
   final String _pin;

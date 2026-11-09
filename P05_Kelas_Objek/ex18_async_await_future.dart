@@ -1,7 +1,3 @@
-// Jalankan:
-//   dart ex18_async_await_future.dart 1   -> mode 1 (await)
-//   dart ex18_async_await_future.dart 2   -> mode 2 (then)
-// Jika dijalankan tanpa argumen (mis. tombol Run di VS Code), dipakai mode 1.
 void main(List<String> args) async {
   var p = Person();
   print('job 1');

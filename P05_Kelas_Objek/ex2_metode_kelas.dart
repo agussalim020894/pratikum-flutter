@@ -1,4 +1,3 @@
-// [Dart 3 / null safety] atribut tanpa nilai awal dibuat nullable (int?)
 class Point {
   int? x;
   int? y;
