@@ -1,6 +1,3 @@
-// Praktikum 7 - G. Kelas Image dalam ListView
-// Gambar: images/logo_kemdikbud.jpg dan images/logo_polbeng.png
-// Jalankan: flutter run -t lib/langkah/g3_listview_image.dart
 import 'package:flutter/material.dart';
 
 void main() {

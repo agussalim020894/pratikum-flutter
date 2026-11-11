@@ -1,8 +1,3 @@
-// Praktikum 7 - Evaluasi 3
-// Menampilkan gambar profil dan biodata diri.
-// GANTI data di bawah ini dengan biodata Anda sendiri, dan ganti file
-// images/profil.png dengan foto Anda (nama file tetap profil.png).
-// Jalankan: flutter run -t lib/evaluasi/eval3_profil.dart
 import 'package:flutter/material.dart';
 
 void main() {
@@ -28,13 +23,11 @@ class MyApp extends StatelessWidget {
 class Home extends StatelessWidget {
   const Home({Key? key}) : super(key: key);
 
-  // ===== Ubah biodata di sini =====
-  final String namaLengkap = 'Nama Lengkap Anda';
-  final String ttl = 'Bengkalis, 1 Januari 2005';
-  final String email = 'email@contoh.com';
-  final String noHp = '0812-3456-7890';
-  final String hobby = 'Membaca, Coding';
-  // ================================
+  final String namaLengkap = 'Agus Salim';
+  final String ttl = 'Bukit Batu, 02 Agustus 1994';
+  final String email = 'agus.andesa.fc@gmail.com';
+  final String noHp = '0823 2235 5577';
+  final String hobby = 'Olahraga, Coding, dan Jalan-Jalan';
 
   Widget barisBiodata(IconData ikon, String label, String nilai) {
     return Padding(

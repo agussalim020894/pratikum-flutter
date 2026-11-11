@@ -1,5 +1,3 @@
-// Praktikum 7 - G. Action Button di AppBar (versi modul, 2 tombol)
-// Jalankan: flutter run -t lib/langkah/g4_action_button.dart
 import 'package:flutter/material.dart';
 
 void main() {
@@ -69,7 +67,7 @@ class HomeState extends State<Home> {
         children: <Widget>[
           Image.asset(
             fileName,
-            height: 350.0,
+            height: 500.0,
             fit: BoxFit.fill,
           ),
         ],

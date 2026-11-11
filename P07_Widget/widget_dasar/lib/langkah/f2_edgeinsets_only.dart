@@ -1,5 +1,3 @@
-// Praktikum 7 - F. Mengatur Jarak Komponen: EdgeInsets.only()
-// Jalankan: flutter run -t lib/langkah/f2_edgeinsets_only.dart
 import 'package:flutter/material.dart';
 
 void main() {

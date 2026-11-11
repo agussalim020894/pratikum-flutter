@@ -1,5 +1,3 @@
-// Tes sederhana: memastikan aplikasi praktikum 6 tampil dengan benar.
-// Jalankan: flutter test
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:flutter_test_app/main.dart';

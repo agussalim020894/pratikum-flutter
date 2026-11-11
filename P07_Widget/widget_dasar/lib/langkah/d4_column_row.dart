@@ -1,5 +1,3 @@
-// Praktikum 7 - D. Column berisi Row
-// Jalankan: flutter run -t lib/langkah/d4_column_row.dart
 import 'package:flutter/material.dart';
 
 void main() {

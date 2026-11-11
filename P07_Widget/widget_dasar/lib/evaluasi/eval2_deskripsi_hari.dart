@@ -1,6 +1,3 @@
-// Praktikum 7 - Evaluasi 2
-// Menampilkan deskripsi hari sesuai tombol yang diklik.
-// Jalankan: flutter run -t lib/evaluasi/eval2_deskripsi_hari.dart
 import 'package:flutter/material.dart';
 
 void main() {

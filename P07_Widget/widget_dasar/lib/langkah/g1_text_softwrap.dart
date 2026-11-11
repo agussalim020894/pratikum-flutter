@@ -1,5 +1,3 @@
-// Praktikum 7 - G. Kelas Text: properti softWrap
-// Jalankan: flutter run -t lib/langkah/g1_text_softwrap.dart
 import 'package:flutter/material.dart';
 
 void main() {

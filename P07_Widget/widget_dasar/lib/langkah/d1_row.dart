@@ -1,10 +1,3 @@
-// Praktikum 7 - D. Kelas Row
-// Jalankan: flutter run -t lib/langkah/d1_row.dart
-//
-// Catatan (sesuai modul): di layar HP yang sempit, 4 tombol dalam satu Row
-// bisa melebihi lebar layar sehingga muncul garis kuning-hitam
-// "RIGHT OVERFLOWED BY .. PIXELS". Atur nilai width Container pemisah
-// (misalnya dari 10 menjadi 2) agar sesuai lebar layar HP Anda.
 import 'package:flutter/material.dart';
 
 void main() {

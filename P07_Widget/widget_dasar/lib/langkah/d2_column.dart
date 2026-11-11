@@ -1,5 +1,3 @@
-// Praktikum 7 - D. Kelas Column
-// Jalankan: flutter run -t lib/langkah/d2_column.dart
 import 'package:flutter/material.dart';
 
 void main() {

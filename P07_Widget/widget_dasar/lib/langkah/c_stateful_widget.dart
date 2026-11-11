@@ -1,5 +1,3 @@
-// Praktikum 7 - C. Kelas Stateful Widget
-// Jalankan: flutter run -t lib/langkah/c_stateful_widget.dart
 import 'package:flutter/material.dart';
 
 void main() {

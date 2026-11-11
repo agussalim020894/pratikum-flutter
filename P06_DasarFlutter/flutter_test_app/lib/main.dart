@@ -1,8 +1,3 @@
-// Praktikum 6 - Dasar-Dasar Flutter
-// A. Memahami Struktur Kode Dasar Aplikasi Flutter
-//
-// Jalankan: buka folder ini di VS Code lalu tekan F5,
-// atau di terminal: flutter run   (pilih Chrome / Windows / emulator Android)
 import 'package:flutter/material.dart';
 
 void main() {

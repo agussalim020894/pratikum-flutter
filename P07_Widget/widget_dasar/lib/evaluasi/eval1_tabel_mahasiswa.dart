@@ -1,6 +1,3 @@
-// Praktikum 7 - Evaluasi 1
-// Menampilkan data mahasiswa menggunakan Row dan Column.
-// Jalankan: flutter run -t lib/evaluasi/eval1_tabel_mahasiswa.dart
 import 'package:flutter/material.dart';
 
 void main() {
@@ -30,6 +27,7 @@ class Home extends StatelessWidget {
     ['No', 'NIM', 'NAMA'],
     ['1', '1106315', 'Depandi Enda'],
     ['2', '1106316', 'Budi Handoyo'],
+    ['3', '1106317', 'Agus Salim'],
   ];
 
   Widget sel(String teks, double lebar, {bool header = false}) {

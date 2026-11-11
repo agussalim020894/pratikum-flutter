@@ -1,6 +1,3 @@
-// Praktikum 7 - A. Text Widget
-// Jalankan: flutter run -t lib/langkah/a_text_widget.dart
-// (atau pilih "P07 A. Text Widget" di menu Run and Debug VS Code)
 import 'package:flutter/material.dart';
 
 void main() {

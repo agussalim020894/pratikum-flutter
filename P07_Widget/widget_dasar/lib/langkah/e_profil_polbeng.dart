@@ -1,6 +1,3 @@
-// Praktikum 7 - E. Penerapan Row dan Column dalam UI
-// Gambar: images/logo_polbeng.png (sudah didaftarkan di pubspec.yaml)
-// Jalankan: flutter run -t lib/langkah/e_profil_polbeng.dart
 import 'package:flutter/material.dart';
 
 void main() {

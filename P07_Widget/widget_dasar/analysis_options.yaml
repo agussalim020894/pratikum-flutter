@@ -13,3 +13,9 @@ linter:
     # jadi saran (info) berikut dimatikan agar panel PROBLEMS bersih.
     use_super_parameters: false
     sort_child_properties_last: false
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - web/**
+    - windows/**

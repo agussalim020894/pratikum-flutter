@@ -1,5 +1,3 @@
-// Praktikum 7 - G. Kelas Text: properti textAlign
-// Jalankan: flutter run -t lib/langkah/g2_text_align.dart
 import 'package:flutter/material.dart';
 
 void main() {

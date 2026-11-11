@@ -1,5 +1,3 @@
-// Praktikum 7 - B. ElevatedButton Widget
-// Jalankan: flutter run -t lib/langkah/b_elevated_button.dart
 import 'package:flutter/material.dart';
 
 void main() {
