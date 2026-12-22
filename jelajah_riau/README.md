@@ -82,7 +82,8 @@ Jalankan di emulator atau HP Android, bukan Chrome atau Windows, karena SQLite (
 - Key dibaca dengan `String.fromEnvironment('OWM_API_KEY')`, tidak ditulis di kode.
 - `Future` cuaca dibuat di `initState`, jadi menekan ikon hati tidak memuat ulang cuaca.
 - Timeout 10 detik. Pesan error: tanpa key → "API key belum diatur"; key salah → "API key salah atau belum aktif";
-  tanpa internet → "Tidak ada koneksi internet". Semua dengan tombol **Coba lagi**.
+  tanpa internet → "Tidak ada koneksi internet"; sertifikat bermasalah → "Koneksi tidak aman, coba jaringan lain";
+  balasan rusak → "Data cuaca tidak bisa dibaca". Semua dengan tombol **Coba lagi**.
 - Batasan: key tetap tersimpan di dalam APK, jadi jangan pakai key berbayar.
 
 ## Catatan versi 3.50
@@ -98,5 +99,5 @@ Package `material_ui` sudah dipasang otomatis oleh `flutter create`, bukan tamba
 
 ```
 flutter analyze   # No issues found
-flutter test      # 11 tes: validator, ikon kab/kota, pencarian + List/Grid, ikon mata, drawer, dialog keluar, Cuaca.fromJson, cuaca tanpa key, Coba lagi
+flutter test      # 12 tes: validator, ikon kab/kota, pencarian + List/Grid, ikon mata, drawer, dialog keluar, Cuaca.fromJson, cuaca tanpa key, Coba lagi, pesan galat cuaca
 ```

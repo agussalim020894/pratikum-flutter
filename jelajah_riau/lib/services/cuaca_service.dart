@@ -3,6 +3,7 @@
 
 import 'dart:async';
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:http/http.dart' as http;
 
@@ -12,15 +13,20 @@ import '../models/cuaca.dart';
 // Batasannya: key tetap ikut di dalam APK, jadi jangan pakai key berbayar.
 const _apiKey = String.fromEnvironment('OWM_API_KEY');
 
-Future<Cuaca> ambilCuaca(double lat, double lon) async {
-  if (_apiKey.isEmpty) throw Exception('API key belum diatur');
+// apiKey hanya diisi oleh tes; aplikasi selalu memakai key dari env.json.
+Future<Cuaca> ambilCuaca(
+  double lat,
+  double lon, {
+  String apiKey = _apiKey,
+}) async {
+  if (apiKey.isEmpty) throw Exception('API key belum diatur');
 
   final uri = Uri.https('api.openweathermap.org', '/data/2.5/weather', {
     'lat': '$lat',
     'lon': '$lon',
     'units': 'metric',
     'lang': 'id',
-    'appid': _apiKey,
+    'appid': apiKey,
   });
 
   final http.Response respons;
@@ -30,6 +36,9 @@ Future<Cuaca> ambilCuaca(double lat, double lon) async {
     throw Exception('Koneksi terlalu lama, coba lagi');
   } on http.ClientException {
     throw Exception('Tidak ada koneksi internet');
+  } on TlsException {
+    // Sertifikat tidak cocok, misalnya Wi-Fi yang meminta login dulu
+    throw Exception('Koneksi tidak aman, coba jaringan lain');
   }
 
   if (respons.statusCode == 401) {
@@ -38,5 +47,10 @@ Future<Cuaca> ambilCuaca(double lat, double lon) async {
   if (respons.statusCode != 200) {
     throw Exception('Gagal memuat cuaca (kode ${respons.statusCode})');
   }
-  return Cuaca.fromJson(jsonDecode(respons.body) as Map<String, dynamic>);
+  try {
+    return Cuaca.fromJson(jsonDecode(respons.body) as Map<String, dynamic>);
+  } catch (_) {
+    // Balasan bukan JSON, atau isinya tidak lengkap
+    throw Exception('Data cuaca tidak bisa dibaca');
+  }
 }

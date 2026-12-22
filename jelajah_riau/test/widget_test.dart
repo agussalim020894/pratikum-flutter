@@ -1,10 +1,15 @@
 // Uji tampilan P8–P12 tanpa SQLite (muat() tidak dipanggil di flutter test).
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
 import 'package:jelajah_riau/data/kab_kota_data.dart';
 import 'package:jelajah_riau/models/cuaca.dart';
 import 'package:jelajah_riau/providers/favorit_provider.dart';
 import 'package:jelajah_riau/screens/daftar_screen.dart';
 import 'package:jelajah_riau/screens/login_screen.dart';
+import 'package:jelajah_riau/services/cuaca_service.dart';
 import 'package:jelajah_riau/widgets/cuaca_card.dart';
 import 'package:jelajah_riau/widgets/kab_kota_card.dart';
 import 'package:material_ui/material_ui.dart';
@@ -165,5 +170,25 @@ void main() {
     expect(find.text('Coba lagi'), findsNothing); // sedang loading lagi
     await tester.pump();
     expect(find.text('Coba lagi'), findsOneWidget);
+  });
+
+  test('P12: galat cuaca memakai pesan yang mudah dibaca', () async {
+    Future<String> galat(MockClientHandler balasan) => http.runWithClient(
+      () => ambilCuaca(
+        0.5,
+        101.4,
+        apiKey: 'uji',
+      ).then((_) => 'tidak ada galat', onError: (Object e) => e.toString()),
+      () => MockClient(balasan),
+    );
+
+    expect(
+      await galat((_) async => throw const HandshakeException('CERT')),
+      'Exception: Koneksi tidak aman, coba jaringan lain',
+    );
+    const rusak = 'Exception: Data cuaca tidak bisa dibaca';
+    for (final isi in ['<html>login wifi</html>', '{}', '{"weather":[]}']) {
+      expect(await galat((_) async => http.Response(isi, 200)), rusak);
+    }
   });
 }

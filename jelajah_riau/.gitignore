@@ -49,3 +49,7 @@ app.*.map.json
 
 # API key OpenWeather (P12), jangan di-commit
 env.json
+
+# Catatan internal plugin Claude: perintah terminal dan lokasi folder
+.claude-flow/
+.swarm/
